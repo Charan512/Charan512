@@ -28,11 +28,23 @@
 I am an **AI Systems & Full-Stack Engineer** pursuing my B.Tech in Artificial Intelligence & Machine Learning (`CGPA: 8.71`, 2023–2027). I specialize in building **autonomous multi-agent LLM architectures**, **vector retrieval pipelines**, and **high-concurrency web platforms** from prototype to production.
 
 ```yaml
-Current Role:  Python Developer Intern @ NDV TechSys Solutions LLP (Building TopRankAgent)
-Past Role:     AI Intern @ Stikbook Inc. (ETL & n8n Workflow Automation)
+Current Role:  Python Developer Intern @ NDV TechSys Solutions LLP (July 2026 – Present)
+Past Role:     AI Intern @ Stikbook Inc. (May 2026 – July 2026)
 Core Focus:    Multi-Agent Orchestration · FastAPI · PostgreSQL · Vector Search · Next.js
 Leadership:    Tech Lead @ ACM Student Chapter (SRKREC)
 ```
+
+---
+
+## 💼 Experience
+
+- **Python Developer Intern — NDV TechSys Solutions LLP** *(July 2026 – Present | Remote)*
+  - Leading backend architecture for [**TopRankAgent**](https://toprankagent.com), an enterprise multi-tenant B2B SaaS platform running an autonomous **13-engine SEO/AEO/GEO pipeline** across **225+ FastAPI routes** and PostgreSQL.
+  - Engineered hybrid agent workflows (0-token deterministic analyzers + micro-LLMs), **Celery + Redis** async task queues, 3-tier RBAC, and automated **19-page Playwright PDF** audit generation.
+
+- **AI Intern — Stikbook Inc.** *(May 2026 – July 2026 | Remote)*
+  - Automated end-to-end data ingestion and multi-step workflows using **n8n** and Python ETL pipelines, reducing manual overhead by 40%.
+  - Built validation scripts and benchmarked predictive baselines across classical ML and neural network architectures.
 
 ---
 
@@ -116,8 +128,6 @@ Leadership:    Tech Lead @ ACM Student Chapter (SRKREC)
     </td>
   </tr>
 </table>
-
-> *Currently also leading backend architecture on [**TopRankAgent**](https://toprankagent.com) (Private Repo) — a multi-tenant 13-engine SEO/AEO/GEO SaaS platform running 225+ FastAPI routes, Celery, Redis, and headless Playwright PDF generation.*
 
 ---
 
