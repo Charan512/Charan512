@@ -1,0 +1,15 @@
+<svg width="100%" viewBox="0 0 1200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerWave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#00D4FF" />
+    </linearGradient>
+    <linearGradient id="footerWave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+  <path d="M0 40 Q 300 90 600 40 T 1200 45 L 1200 100 L 0 100 Z" fill="url(#footerWave2)" />
+  <path d="M0 55 Q 350 15 700 60 T 1200 50 L 1200 100 L 0 100 Z" fill="url(#footerWave1)" />
+</svg>

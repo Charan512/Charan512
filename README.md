@@ -1,9 +1,9 @@
 <!-- Hero Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:00D4FF&height=210&section=header&text=Sri%20Ram%20Charan%20Nalla&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20%26%20Full-Stack%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Header Banner" />
+  <img src="./banner.svg" width="100%" alt="Sri Ram Charan Nalla — AI Systems & Full-Stack Engineer" />
 
   <a href="https://nsrcharan.vercel.app">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=AI+Systems+%26+Full-Stack+Engineer;Multi-Agent+LLM+Orchestration+%26+RAG+Pipelines;High-Performance+Backends+(FastAPI+%7C+Node.js+%7C+Celery);Smart+India+Hackathon+2025+National+Runner-Up" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=00D4FF&center=true&vCenter=true&width=800&lines=Multi-Agent+LLM+Orchestration+%26+RAG+Pipelines;High-Performance+Backends+(FastAPI+%7C+Node.js+%7C+Celery);Smart+India+Hackathon+2025+National+Runner-Up" alt="Typing SVG" />
   </a>
 
   <br />
@@ -142,4 +142,4 @@ Leadership:    Tech Lead @ ACM Student Chapter (SRKREC)
 </div>
 
 <!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:00D4FF&height=100&section=footer" width="100%" alt="Footer Wave" />
+<img src="./footer.svg" width="100%" alt="Footer Wave" />
