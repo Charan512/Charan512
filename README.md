@@ -138,7 +138,7 @@ Leadership:    Tech Lead @ ACM Student Chapter (SRKREC)
   <br />
   <img src="https://streak-stats.demolab.com?user=Charan512&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="GitHub Streak" />
   <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Charan512&theme=tokyo-night&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Charan512&theme=tokyonight" width="95%" alt="Contribution Graph" />
 </div>
 
 <!-- Footer Wave -->
